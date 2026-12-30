@@ -1,0 +1,6 @@
+{
+  "expected_interval_minutes": 5,
+  "persistence_minutes": 15,
+  "cpu_usage_threshold": null,
+  "cpu_temperature_threshold": null
+}

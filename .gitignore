@@ -1,0 +1,15 @@
+# Credentials remain local. Arbitrary customer folders are ignored by default.
+settings_local.py
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.log
+/*/
+!/customer_statistic/
+!/requirements/
+!/metadata_examples/
+!/tests/
+

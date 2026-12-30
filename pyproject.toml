@@ -1,0 +1,7 @@
+[project]
+name = "inefi-customer-device-statistic"
+version = "0.1.0"
+description = "Resumable customer telemetry exports and evidence-based local health reports"
+requires-python = ">=3.11"
+dependencies = ["tzdata>=2025.1", "pyodbc>=5.2", "pymongo>=4.10,<5"]
+

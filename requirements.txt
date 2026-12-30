@@ -1,0 +1,8 @@
+# Export and core analysis use Python's standard library.
+# IANA timezone data for optional business-hours metadata on Windows:
+tzdata>=2025.1
+# Optional read-only SQL inventory import (Microsoft ODBC driver required):
+pyodbc>=5.2
+# Optional read-only latest MongoDB snapshot comparison:
+pymongo>=4.10,<5
+
